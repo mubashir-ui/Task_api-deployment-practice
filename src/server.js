@@ -4,8 +4,7 @@ import dbConn from "./config/db.js"//this is database connection
 import app from "./app.js"
 
 try {
-    dns.setServers(["8.8.8.8", "1.1.1.1"]);
-    const listenOn = process.env.PORT || 6000
+
 
     // connecting db
     const mongoURI = process.env.MONGO_URI
