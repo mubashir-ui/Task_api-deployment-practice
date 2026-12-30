@@ -1,4 +1,3 @@
-import dns from "node:dns";
 import "dotenv/config" // this configure the env file automatically
 import dbConn from "./config/db.js"//this is database connection
 import app from "./app.js"
