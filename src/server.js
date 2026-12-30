@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-=======
-
->>>>>>> aa251f2 (remove dns)
 import "dotenv/config" // this configure the env file automatically
 import dbConn from "./config/db.js"//this is database connection
 import app from "./app.js"
@@ -14,6 +10,7 @@ try {
     await dbConn(mongoURI)
 
     // listening on port
+    const listenOn = process.env.PORT || 6000
     app.listen(listenOn, () => {
         console.log("server started successfully")
     })
